@@ -1,0 +1,90 @@
+/* Top Navigation Mobile */
+
+.top-navigation-mobile {
+  height: 56px;
+  padding: 16px;
+  background-color: #000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  z-index: 2;
+}
+
+.top-navigation-mobile::before {
+  content: "";
+  z-index: -1;
+  background-color: #000;
+  transition: background-color 0.4s;
+  position: absolute;
+  inset: 0;
+}
+
+.top-navigation-mobile .logo {
+  display: flex;
+  align-items: center;
+}
+
+.top-navigation-mobile .side-nav {
+  display: flex;
+  align-items: center;
+}
+
+.top-navigation-mobile .side-nav .app-btn {
+  font-weight: 700;
+  font-size: 0.8125rem;
+  border-radius: 9999px;
+  text-align: center;
+  vertical-align: middle;
+  background-color: #fff;
+  min-block-size: 32px;
+  padding-block: 4px;
+  padding-inline: 16px;
+  color: #000;
+  font-family: var(--font-spotify-mix-ui);
+  display: flex;
+  align-items: center;
+}
+
+.top-navigation-mobile .side-nav .hamburger {
+  padding: 12px;
+  margin: 0 0 0 16px;
+  display: flex;
+  align-items: center;
+}
+
+/* Bottom Navigation Mobile */
+.bottom-navigation-mobile {
+  position: fixed;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  height: 70px;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.bottom-navigation-mobile .nav-btn{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    height: 100%;
+    text-align: center;
+}
+
+.bottom-navigation-mobile .nav-btn:last-of-type{
+    gap: 8px;
+}
+
+.bottom-navigation-mobile .nav-btn span {
+  color: var(--color-accent);
+  font-size: 0.6875rem;
+}

@@ -6,6 +6,10 @@
   box-sizing: border-box;
 }
 
+a{
+    text-decoration: none;
+}
+
 @font-face {
     font-family: "SpotifyMixMono";
     src: url(../fonts/SpotifyMixMono-Regular.woff2) format(woff2);
@@ -44,5 +48,12 @@
 
 html{
     background-color: var(--color-bg);
-    color: var(--color-primary);
+}
+
+body{
+    color:  #fff;
+    text-transform: none;
+    font-size: 16px;
+    line-height: normal;
+    font-family: var(--font-spotify-mix-ui);
 }
