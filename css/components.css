@@ -239,3 +239,9 @@ footer > .footer-bottom > .footer-bottom-section3 > .svg{
 footer > .footer-bottom > .footer-bottom-section3 > span{
   font-family: var(--font-spotify-mix-ui-bold);
 }
+
+@media(min-width: 800px){
+  .small-devices{
+    display: none;
+  }
+}
