@@ -1,0 +1,21 @@
+main{
+    margin-top: 56px;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    z-index: -1;
+}
+
+footer{
+    text-align: start;
+    background-color: var(--color-bg);
+    padding: 8px 16px 132px;
+    width: 100%;
+}
+
+footer hr{
+    border: 0;
+    border-block-start: 1px solid #292929;
+    margin-block: 20px;
+}

@@ -6,31 +6,31 @@
   box-sizing: border-box;
 }
 
-a{
-    text-decoration: none;
+a {
+  text-decoration: none;
 }
 
 @font-face {
-    font-family: "SpotifyMixMono";
-    src: url(../fonts/SpotifyMixMono-Regular.woff2) format(woff2);
-    font-weight: 400;
+  font-family: "SpotifyMixMono";
+  src: url(../fonts/SpotifyMixMono-Regular.woff2) format(woff2);
+  font-weight: 400;
 }
 
 @font-face {
-    font-family: "SpotifyMixUIBold";
-    src: url(../fonts/SpotifyMixUI-Bold.woff2) format(woff2);
-    font-weight: bold;
+  font-family: "SpotifyMixUIBold";
+  src: url(../fonts/SpotifyMixUI-Bold.woff2) format(woff2);
+  font-weight: bold;
 }
 
 @font-face {
-    font-family: "SpotifyMixUI";
-    src: url(../fonts/SpotifyMixUI-Regular.woff2) format(woff2);
-    font-weight: 400;
+  font-family: "SpotifyMixUI";
+  src: url(../fonts/SpotifyMixUI-Regular.woff2) format(woff2);
+  font-weight: 400;
 }
 
 @font-face {
-    font-family: "SpotifyMixUITitle";
-    src: url(../fonts/SpotifyMixUITitleVariable.woff2) format(woff2);
+  font-family: "SpotifyMixUITitle";
+  src: url(../fonts/SpotifyMixUITitleVariable.woff2) format(woff2);
 }
 
 :root {
@@ -38,22 +38,23 @@ a{
   --color-primary: #fff;
   --color-secondary: #121212;
   --color-accent: #b3b3b3;
-  --font-spotify-mix-mono : "SpotifyMixMono";
+  --color-bg-transparent: #000000d0;
+  --font-spotify-mix-mono: "SpotifyMixMono";
   --font-spotify-mix-ui-bold: "SpotifyMixUIBold";
   --font-spotify-mix-ui: "SpotifyMixUI";
   --font-spotify-mix-ui-title: "SpotifyMixUITitle";
   --text-size-base: 1rem;
 }
 
-
-html{
-    background-color: var(--color-bg);
+html {
+  background-color: var(--color-bg);
+  scrollbar-width: none;
 }
 
-body{
-    color:  #fff;
-    text-transform: none;
-    font-size: 16px;
-    line-height: normal;
-    font-family: var(--font-spotify-mix-ui);
+body {
+  color: #fff;
+  text-transform: none;
+  font-size: 16px;
+  line-height: normal;
+  font-family: var(--font-spotify-mix-ui);
 }
